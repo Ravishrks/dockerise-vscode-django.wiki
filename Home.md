@@ -1,0 +1,1 @@
+Explore the ready to use, pre configured setup of django, node, alpine with gulp taskrunner with the power of VScode. You can even test you ssl connection locally without deploying to server with zero configuration, simply update your account specific detail such as domain name and mail address. Deployment ready by default.
